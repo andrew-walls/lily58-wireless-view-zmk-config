@@ -21,32 +21,6 @@
             bindings = <&kp DEL>;
             key-positions = <20 21>;
         };
-
-        DP_email {
-            bindings = <&email>;
-            key-positions = <14 15>;
-        };
-
-        numpad {
-            bindings = <&mo 3>;
-            key-positions = <25 52>;
-        };
-    };
-
-    macros {
-        email: email {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&kp A &kp W &kp A &kp L &kp L &kp S &kp AT &kp D &kp A &kp T &kp A &kp P &kp E &kp R &kp K &kp DOT &kp C &kp O &kp M>;
-            label = "EMAIL";
-        };
-
-        kp_00: kp_00 {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&kp N0 &kp N0>;
-            label = "KP_00";
-        };
     };
 
     keymap {
@@ -110,16 +84,6 @@
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
-        };
-
-        layer_3 {
-            bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans                    &trans           &trans           &kp KP_DIVIDE    &kp KP_MULTIPLY  &trans           &trans
-&trans  &trans  &trans  &trans  &trans  &trans                    &trans           &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp KP_SUBTRACT  &trans
-&trans  &trans  &trans  &trans  &trans  &trans                    &trans           &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp KP_PLUS      &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans           &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp ENTER        &trans
-                        &trans  &trans  &trans  &trans    &trans  &kp KP_NUMBER_0  &kp_00           &kp DOT
-            >;
         };
     };
 };
